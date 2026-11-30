@@ -22,7 +22,7 @@ bindings = []
 [dependencies]
 # Pinned to a commit while the SDK is in development; the crate is published
 # once it is stable.
-magnetar-component-sdk = { git = "https://github.com/astorise/magnetar-component-sdk", rev = "9918c8a9507b20a7cb456d069bc5b3b8cf5b0bc4" }
+magnetar-component-sdk = { git = "https://github.com/astorise/magnetar-component-sdk", rev = "80f9aa9736ff84304a8460be5606a92d04f8c2e6" }
 # The contract: pinned by commit while the crate is in development, and the
 # feature names the contract version this Component targets.
 magnetar-component-api = { git = "https://github.com/astorise/magnetar-component-api", rev = "c09e55b596e28304173150d10f299704ca22745f", features = ["v1_8"] }

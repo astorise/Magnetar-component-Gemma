@@ -107,7 +107,7 @@ dependencies = [
 [[package]]
 name = "magnetar-component-sdk"
 version = "0.1.0"
-source = "git+https://github.com/astorise/magnetar-component-sdk?rev=9918c8a9507b20a7cb456d069bc5b3b8cf5b0bc4#9918c8a9507b20a7cb456d069bc5b3b8cf5b0bc4"
+source = "git+https://github.com/astorise/magnetar-component-sdk?rev=80f9aa9736ff84304a8460be5606a92d04f8c2e6#80f9aa9736ff84304a8460be5606a92d04f8c2e6"
 
 [[package]]
 name = "memchr"
