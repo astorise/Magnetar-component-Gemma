@@ -1,0 +1,14 @@
+name: Update OpenSpec Board
+
+on:
+  push:
+    branches: [main, claude/charming-lamport-1b9m74]
+    paths:
+      - 'openspec/**'
+  workflow_dispatch:
+
+jobs:
+  sync:
+    uses: astorise/.github/.github/workflows/sync-openspec.yml@main
+    secrets:
+      PROJECTS_TOKEN: ${{ secrets.PROJECTS_TOKEN }}
