@@ -320,6 +320,8 @@ fn check(name: &str, checkpoint: &Checkpoint, segment: Segment) {
     }
     let expected = std::fs::read_to_string(&path)
         .unwrap_or_else(|error| panic!("golden graph {}: {error}", path.display()));
+    // Git may check out text fixtures with CRLF on Windows; graph output uses LF.
+    let expected = expected.replace("\r\n", "\n");
     assert_eq!(
         sink.text, expected,
         "graph '{name}' differs from tests/golden/{name}.txt"
